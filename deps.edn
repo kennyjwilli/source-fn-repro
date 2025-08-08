@@ -1,0 +1,2 @@
+{:paths   []
+ :aliases {:lib1 {:extra-deps {lib1/lib1 {:local/root "code/lib1"}}}}}
